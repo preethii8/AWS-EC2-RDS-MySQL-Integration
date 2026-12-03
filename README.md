@@ -44,3 +44,12 @@ USE company;
 ## Result
 Successfully connected an EC2 instance to
 Amazon RDS MySQL and created a database.
+## Architecture
+
+See [Architecture Documentation](architecture.md)
+for the AWS infrastructure and connectivity flow.
+
+## SQL Scripts
+
+See [Database Commands](database-commands.sql)
+for the SQL commands used in this project.
